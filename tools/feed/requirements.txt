@@ -1,0 +1,3 @@
+# Runtime deps for replayer.py and the live broker test.
+# generate_feed.py is stdlib-only and needs nothing from here.
+paho-mqtt==2.1.0

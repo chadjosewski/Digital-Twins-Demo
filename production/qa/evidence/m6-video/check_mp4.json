@@ -1,0 +1,138 @@
+{
+  "ok": true,
+  "summary": {
+    "file": "E:\\_unreal_repos\\SAS_DT_Demo\\Saved\\MovieRenders\\TwinDemo\\A\\MiniWarehouseTwin_60s_1080p30.mp4",
+    "file_size": 67243463,
+    "ftyp": {
+      "major_brand": "mp42",
+      "minor_version": 0,
+      "compatible_brands": [
+        "mp41",
+        "isom"
+      ]
+    },
+    "top_level": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "size": 24,
+        "largesize": false
+      },
+      {
+        "type": "uuid",
+        "offset": 24,
+        "size": 40,
+        "largesize": false
+      },
+      {
+        "type": "mdat",
+        "offset": 64,
+        "size": 67235221,
+        "largesize": false
+      },
+      {
+        "type": "moov",
+        "offset": 67235285,
+        "size": 8178,
+        "largesize": false
+      }
+    ],
+    "moov_before_mdat": false,
+    "fragmented": false,
+    "movie_timescale": 30000,
+    "movie_duration": 1799998,
+    "duration_s": 59.99993333333333,
+    "tracks": [
+      {
+        "track_id": 1,
+        "tkhd_width": 1920.0,
+        "tkhd_height": 1080.0,
+        "tkhd_duration_s": 59.99993333333333,
+        "edit_list": false,
+        "timescale": 30000,
+        "media_duration": 1799998,
+        "media_duration_s": 59.99993333333333,
+        "handler": "vide",
+        "handler_name": "VideoHandler",
+        "sample_entries": [
+          {
+            "fourcc": "avc1",
+            "width": 1920,
+            "height": 1080,
+            "avcC": {
+              "profile": 100,
+              "profile_name": "High",
+              "constraint_flags": 0,
+              "level": 40,
+              "level_str": "4.0"
+            }
+          }
+        ],
+        "codec": "avc1",
+        "entry_width": 1920,
+        "entry_height": 1080,
+        "avcC": {
+          "profile": 100,
+          "profile_name": "High",
+          "constraint_flags": 0,
+          "level": 40,
+          "level_str": "4.0"
+        },
+        "stts_runs": [
+          [
+            1001,
+            1000
+          ],
+          [
+            1,
+            999
+          ],
+          [
+            798,
+            1000
+          ]
+        ],
+        "sample_count": 1800,
+        "stts_duration_s": 59.999966666666666,
+        "frame_count": 1800,
+        "fps": 30.000016666675926,
+        "constant_frame_rate": false,
+        "stsz_sample_count": 1800
+      }
+    ],
+    "video_tracks": 1,
+    "audio_tracks": 0
+  },
+  "checks": [
+    {
+      "name": "duration",
+      "ok": true,
+      "detail": "movie 60.000 s (mvhd 1799998/30000), expected 60 +- 0.5 s"
+    },
+    {
+      "name": "width",
+      "ok": true,
+      "detail": "video tkhd width 1920, expected 1920"
+    },
+    {
+      "name": "height",
+      "ok": true,
+      "detail": "video tkhd height 1080, expected 1080"
+    },
+    {
+      "name": "fps",
+      "ok": true,
+      "detail": "1800 frames over 60.0000 s = 30.000 fps (stts), expected 30 +- 0.01"
+    },
+    {
+      "name": "codec",
+      "ok": true,
+      "detail": "video sample entry 'avc1' (avcC profile 100 High, level 4.0), expected 'avc1'"
+    },
+    {
+      "name": "no_audio",
+      "ok": true,
+      "detail": "0 audio track(s), expected none"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+[submodule "Plugins/GitSourceControl"]
+	path = Plugins/GitSourceControl
+	url = https://github.com/ProjectBorealis/UEGitPlugin.git
+	branch = dev
+	ignore = untracked

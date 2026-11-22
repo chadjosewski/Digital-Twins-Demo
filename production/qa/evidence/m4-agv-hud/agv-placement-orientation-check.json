@@ -1,0 +1,42 @@
+{
+  "actor": "AGV_01",
+  "label": "AGV_01",
+  "class": "/Game/Twin/Blueprints/BP_AGV.BP_AGV_C",
+  "location_cm": [
+    -900.0,
+    0.0,
+    -0.5
+  ],
+  "yaw_deg": -16.27773094177246,
+  "expected": "PICK_1 (6,10) m via F1 with MapOrigin (-1500,1000,FloorTopZ=-0.5) cm, MapYaw 0 -> (-900, 0, -0.5); yaw = F1(theta_t0=0.2841 rad) = -16.2777 deg",
+  "floor_top_z_cm": -0.5,
+  "actor_forward": [
+    0.959914,
+    -0.280294,
+    0.0
+  ],
+  "front_marker_world_cm": [
+    -826.087,
+    -21.583,
+    14.5
+  ],
+  "front_marker_offset_along_forward_cm": 77.0,
+  "cos(front_marker_dir, forward)": 1.0,
+  "first_leg_world_dir_PICK_1_to_DROP_A": [
+    0.959905,
+    -0.280326
+  ],
+  "cos(forward, first_leg_dir)": 1.0,
+  "pass": true,
+  "visible_bounds_min_cm": [
+    -971.29,
+    -57.69,
+    -0.5
+  ],
+  "visible_bounds_max_cm": [
+    -807.48,
+    57.69,
+    89.5
+  ],
+  "note": "bounds include the hidden Load box (top z=89.5 = 30 cm body + 60 cm load - 0.5); bottom of Body sits on the floor top (z=-0.5)"
+}

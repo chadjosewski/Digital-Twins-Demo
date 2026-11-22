@@ -1,0 +1,6 @@
+# The feed data contract fixes LF line endings, and the tests compare these files
+# byte-for-byte with tools/feed/generate_feed.py output. Keep them LF on every
+# checkout, whatever core.autocrlf says. This file sits next to the data, so
+# committing Content/Data/Feed commits the rule with it.
+*.csv text eol=lf
+*.json text eol=lf

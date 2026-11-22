@@ -1,0 +1,70 @@
+{
+  "stage": "M4 Mqtt mode in BP_FeedDirector (GDD R5/R6, Edge Cases; TR-feed-001, TR-feed-002)",
+  "date": "2026-10-15",
+  "level": "/Game/Twin/Maps/Lvl_Warehouse, actor FeedDirector (FeedMode Mqtt, 127.0.0.1:1883, twin/agv/AGV-01/telemetry, InterpDelay 0.2, MaxExtrapolation 0.3, MqttBufferSize 64, ClockCorrectionRate 2.0, ClockSnapThreshold 0.5)",
+  "method": "Replayer: tools/feed/replayer.py --speed 1 --start-at 540 --loop against Docker twin-mosquitto. A Python Slate post-tick hook logged one row per PIE frame: wall clock, world real time, HUD FeedChipText, AGV_01 location/yaw, director CurrentFeedT/NewestT/CurrentState/KPIs. Kill/restart times come from PowerShell Get-Date on the same clock. Log times are UTC (EDT = UTC-4).",
+  "test0_broker": "docker ps: twin-mosquitto Up, 127.0.0.1:1883->1883/tcp. No other replayer.py process before each start.",
+  "tr_feed_001": {
+    "replayer_started": "2026-10-15T01:41:53.755-04:00",
+    "log": [
+      "05:42:40.363 LogWorld: Bringing World UEDPIE_0_Lvl_Warehouse up for play",
+      "05:42:40.373 LogTwin: Feed status: Connecting (BeginPlay -> StartMqtt -> ConnectMqtt)",
+      "05:42:40.450 LogTwin: MQTT connected to 127.0.0.1:1883",
+      "05:42:40.466 LogTwin: Feed status: Live"
+    ],
+    "chip_sequence": "CONNECTING (first PIE frame 01:42:40.441 EDT) -> 'LIVE · MQTT' at 01:42:40.476 EDT",
+    "chip_live_after_world_up_s": 0.11,
+    "first_agv_movement_from_mqtt": "2026-10-15T01:42:40.491-04:00 (feed t 585.7, AGV_01 snapped from its placement onto the feed pose and kept moving)",
+    "smoothness_window_feed_t": [590.0, 895.0],
+    "frames": 27363,
+    "frame_dt_ms_median": 10.86,
+    "feed_clock_backward_steps": 0,
+    "feed_clock_rate_vs_real_p1_p50_p99": [0.9855, 1.0, 1.0133],
+    "frames_extrapolating_beyond_newest_sample": 2,
+    "moving_frames_csv_speed_gt_0.3": 12275,
+    "moving_frames_with_zero_displacement": 0,
+    "agv_speed_minus_csv_speed_mps_median_p99": [0.0301, 0.1172],
+    "frames_speed_dev_gt_0.3_mps": "2 (feed 625.92 and 824.39; the second is the screenshot hitch frame)",
+    "agv_pos_vs_csv_interp_at_director_feed_t_cm_median_p99_max": [0.0, 0.0, 2.457],
+    "heading_vs_motion_direction_deg_median_p95_p99": [1.42, 4.25, 6.18],
+    "sample_frames_real_s_feedt_newestt_x_y_yaw": [
+      [114.7484, 700.0039, 700.2, -582.47, -93.02, -16.28],
+      [114.7587, 700.0141, 700.2, -581.33, -93.34, -16.28],
+      [114.7691, 700.0244, 700.2, -580.19, -93.66, -16.28],
+      [114.7798, 700.0351, 700.2, -579.01, -93.99, -16.28],
+      [114.7907, 700.0459, 700.2, -577.81, -94.32, -16.28],
+      [114.8037, 700.0588, 700.2, -576.38, -94.72, -16.28],
+      [114.8145, 700.0695, 700.2, -575.18, -95.05, -16.28],
+      [114.8243, 700.0792, 700.2, -574.11, -95.36, -16.28],
+      [114.8349, 700.0898, 700.2, -572.93, -95.68, -16.28],
+      [114.8474, 700.1022, 700.3, -571.54, -96.08, -16.28],
+      [114.8606, 700.1153, 700.3, -570.01, -96.57, -16.28],
+      [114.8722, 700.1269, 700.3, -568.65, -97.0, -16.28]
+    ],
+    "screenshot": "04-hud-mqtt-live.png at feed t 824.0: chip LIVE · MQTT (green), 76 /h, missions 5, MMT 48.0 s, utilization 100 %, AGV MOVING, SIM T+13:44.0",
+    "kpi_crosscheck_at_feed_824": {
+      "director": {"throughput": 75.6, "missions": 5},
+      "csv_recompute_from_first_mqtt_sample_t0_585.9": {"throughput": 75.6, "missions": 5, "mmt_s": 48.03, "utilization_pct": 100.0}
+    },
+    "result": "PASS"
+  },
+  "replayer_loop_restart": "05:47:54.739 LogTwin: Feed restart detected at seq 2, t 0.10 (replayer --loop wraps to t 0, not to --start-at). One frame later KPIs read missions 0 / throughput -- and the feed clock re-seeded at t -0.09; AGV jumped to PICK_1 (-900, 0). OnFeedRestarted -> HandleMqttRestarted works.",
+  "tr_feed_002": {
+    "replayer_killed": "2026-10-15T01:53:57.175-04:00",
+    "chip_stale_after_kill_s": 1.981,
+    "log_stale": "05:53:59.146 Feed status: Stale (+1.971 s)",
+    "held_pose": "CurrentFeedT held at 362.8 = NewestT 362.5 + MaxExtrapolation 0.3",
+    "screenshot": "05-hud-stale.png: chip STALE (amber), SIM T+06:02.8, AGV held carrying a load, 69 /h, missions 7",
+    "replayer_restarted": "2026-10-15T01:55:29.025-04:00 (--start-at 540: forward jump 362.5 -> 540.0, no OnFeedRestarted)",
+    "chip_live_after_restart_s": 1.792,
+    "log_live": "05:55:30.809 Feed status: Live (+1.784 s)",
+    "agv_moving_again_after_restart_s": 1.803,
+    "pie_restarted": false,
+    "result": "PASS"
+  },
+  "test3_stats": [
+    "05:56:19.880 Feed stats: status=Live accepted=7258 dropped=1 parse_errors=0 last_seq=5891 last_t=589.00",
+    "05:59:05.744 Feed stats: status=Live accepted=8917 dropped=1 parse_errors=0 last_seq=7550 last_t=754.90"
+  ],
+  "test4_cleanup": "Replayer killed 2026-10-15T01:59:47-04:00 (05:59:49.413 Feed status: Stale), PIE stopped, broker left running. No Blueprint runtime errors in the PIE log segment."
+}

@@ -1,0 +1,22 @@
+F1 MapToWorld: Blueprint (compiled BPFL_TwinMath, via UE Python call_method) vs independent Python
+tolerances: location 1e-06 cm, yaw 0.0001 deg (MakeRotator/NormalizeAxis are float32), lerp 1e-09 rad
+[PASS] F1_worked_check: in x=0.0 y=1.0 theta=1.570796 psi=0.0 O=[0.0, 0.0, 0.0] | BP loc=(0.000000, -100.000000, 0.000000) yaw=-90.000000 | PY loc=(0.000000, -100.000000, 0.000000) yaw=-90.000000 | max|dLoc|=0.00e+00 |dYaw|=0.00e+00 yaw_in_(-180,180]=True
+[PASS] F1_worked_check_level_origin: in x=0.0 y=1.0 theta=1.570796 psi=0.0 O=[-1500.0, 1000.0, -0.5] | BP loc=(-1500.000000, 900.000000, -0.500000) yaw=-90.000000 | PY loc=(-1500.000000, 900.000000, -0.500000) yaw=-90.000000 | max|dLoc|=0.00e+00 |dYaw|=0.00e+00 yaw_in_(-180,180]=True
+[PASS] nontrivial_psi30_theta0_(2,1): in x=2.0 y=1.0 theta=0.000000 psi=30.0 O=[0.0, 0.0, 0.0] | BP loc=(223.205081, 13.397460, 0.000000) yaw=30.000000 | PY loc=(223.205081, 13.397460, 0.000000) yaw=30.000000 | max|dLoc|=0.00e+00 |dYaw|=0.00e+00 yaw_in_(-180,180]=True
+[PASS] PICK_1_t0_pose: in x=6.0 y=10.0 theta=0.284100 psi=0.0 O=[-1500.0, 1000.0, -0.5] | BP loc=(-900.000000, 0.000000, -0.500000) yaw=-16.277731 | PY loc=(-900.000000, 0.000000, -0.500000) yaw=-16.277731 | max|dLoc|=0.00e+00 |dYaw|=1.79e-08 yaw_in_(-180,180]=True
+[PASS] DROP_B_psi-45_theta2.5: in x=17.3 y=6.7 theta=2.500000 psi=-45.0 O=[-1500.0, 1000.0, -0.5] | BP loc=(-750.466812, -697.056275, -0.500000) yaw=171.760544 | PY loc=(-750.466812, -697.056275, -0.500000) yaw=171.760551 | max|dLoc|=0.00e+00 |dYaw|=7.39e-06 yaw_in_(-180,180]=True
+[PASS] unwind_theta_minus_pi: in x=3.0 y=3.0 theta=-3.141593 psi=0.0 O=[0.0, 0.0, 0.0] | BP loc=(300.000000, -300.000000, 0.000000) yaw=180.000000 | PY loc=(300.000000, -300.000000, 0.000000) yaw=180.000000 | max|dLoc|=0.00e+00 |dYaw|=0.00e+00 yaw_in_(-180,180]=True
+[PASS] unwind_theta_plus_pi: in x=3.0 y=3.0 theta=3.141593 psi=0.0 O=[0.0, 0.0, 0.0] | BP loc=(300.000000, -300.000000, 0.000000) yaw=180.000000 | PY loc=(300.000000, -300.000000, 0.000000) yaw=180.000000 | max|dLoc|=0.00e+00 |dYaw|=0.00e+00 yaw_in_(-180,180]=True
+[PASS] unwind_psi170_theta-pi/2: in x=1.0 y=0.0 theta=-1.570796 psi=170.0 O=[10.0, 20.0, 30.0] | BP loc=(-88.480775, 37.364818, 30.000000) yaw=-100.000000 | PY loc=(-88.480775, 37.364818, 30.000000) yaw=-100.000000 | max|dLoc|=0.00e+00 |dYaw|=0.00e+00 yaw_in_(-180,180]=True
+[PASS] GDD worked check: psi=0, theta=+pi/2, (0,1) m -> world (0,-100) cm, Yaw -90 deg; BP gave (0.0, -100.0), yaw -90.0
+
+LerpAngleRad: A + Alpha*atan2(sin(B-A), cos(B-A))
+[PASS] A=0.0 B=1.5707963267948966 Alpha=0.5 | BP=0.785398163397 PY=0.785398163397 |d|=0.00e+00
+[PASS] A=3.0 B=-3.0 Alpha=0.5 | BP=3.141592653590 PY=3.141592653590 |d|=0.00e+00
+[PASS] A=-3.0 B=3.0 Alpha=0.25 | BP=-3.070796326795 PY=-3.070796326795 |d|=0.00e+00
+[PASS] A=1.0 B=1.0 Alpha=0.7 | BP=1.000000000000 PY=1.000000000000 |d|=0.00e+00
+[PASS] A=0.2841 B=-2.6564 Alpha=1.0 | BP=-2.656400000000 PY=-2.656400000000 |d|=0.00e+00
+[PASS] A=0.2841 B=-2.6564 Alpha=0.0 | BP=0.284100000000 PY=0.284100000000 |d|=0.00e+00
+[PASS] A=-2.9 B=2.9 Alpha=1.0 | BP=-3.383185307180 PY=-3.383185307180 |d|=0.00e+00
+
+OVERALL: PASS

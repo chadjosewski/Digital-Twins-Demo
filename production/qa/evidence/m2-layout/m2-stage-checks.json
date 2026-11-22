@@ -1,0 +1,177 @@
+{
+ "agv_components_pie": [
+  {
+   "comp": "Body",
+   "mesh": "SM_AGV",
+   "visible": true,
+   "custom_depth": true,
+   "stencil": 6,
+   "local_x": [
+    -60,
+    60
+   ],
+   "local_y": [
+    -40,
+    40
+   ],
+   "local_z": [
+    0,
+    30
+   ]
+  },
+  {
+   "comp": "StatusStrip",
+   "mesh": "Cube",
+   "visible": false,
+   "hidden_in_game": true,
+   "custom_depth": false,
+   "note": "placeholder, hidden"
+  },
+  {
+   "comp": "FrontMarker",
+   "mesh": "Cone",
+   "visible": false,
+   "hidden_in_game": true,
+   "custom_depth": false,
+   "note": "placeholder, hidden (was +62..92 cm)"
+  },
+  {
+   "comp": "Load",
+   "mesh": "Cube",
+   "visible_when_carrying": true,
+   "custom_depth": true,
+   "stencil": 5,
+   "local_x": [
+    -50,
+    50
+   ],
+   "local_y": [
+    -40,
+    40
+   ],
+   "local_z": [
+    30,
+    90
+   ]
+  }
+ ],
+ "check_capture_box_cm": {
+  "x": 80,
+  "y": 45,
+  "z": 40,
+  "z_carrying": 100
+ },
+ "inside_box": true,
+ "status_mid": {
+  "component": "Body",
+  "slot": 2,
+  "slot_material_before": "MI_M_AGV_Status",
+  "parent": "M_AgvStatus",
+  "param": "StatusColor",
+  "EmissiveStrength": 3.0
+ },
+ "state_colours_rgb": {
+  "IDLE": [
+   0.15,
+   0.15,
+   0.15
+  ],
+  "MOVING": [
+   0.0,
+   0.08,
+   1.0
+  ],
+  "LOADING": [
+   1.0,
+   0.3,
+   0.0
+  ],
+  "UNLOADING": [
+   0.0,
+   1.0,
+   0.15
+  ],
+  "CHARGING": [
+   0.0,
+   0.85,
+   1.0
+  ],
+  "FAULT": [
+   1.0,
+   0.0,
+   0.0
+  ]
+ },
+ "fault_blink": {
+  "samples": 149,
+  "window_s": 2.0,
+  "toggles": 8,
+  "first_toggles_s_r": [
+   [
+    0.229,
+    1.0
+   ],
+   [
+    0.415,
+    0.03
+   ],
+   [
+    0.66,
+    1.0
+   ],
+   [
+    0.911,
+    0.03
+   ],
+   [
+    1.158,
+    1.0
+   ],
+   [
+    1.413,
+    0.03
+   ],
+   [
+    1.663,
+    1.0
+   ],
+   [
+    1.919,
+    0.03
+   ]
+  ],
+  "expected": "BlinkHz 2 -> toggle every 0.25 s between FaultColor r=1.0 and FaultOffColor r=0.03"
+ },
+ "warmup_gate": {
+  "replay_start_t": 30,
+  "kpi_t0": 0,
+  "e_min_s": 120,
+  "at_t_72.3": {
+   "KpiThroughput": -1.0,
+   "KpiMissionsCompleted": 1,
+   "hud_throughput": "--",
+   "hud_missions": 0,
+   "shot": "04b-warmup-gate-t072.png"
+  },
+  "at_t_205.3": {
+   "KpiThroughput": 70.1,
+   "KpiMissionsCompleted": 4,
+   "hud_throughput": "70 /h",
+   "hud_missions": 4,
+   "shot": "04b-warmup-gate-t205.png"
+  }
+ },
+ "normal_values": {
+  "replay_start_t": 540,
+  "at_t_580.0": {
+   "missions": 10,
+   "throughput": 62.07,
+   "shot": "01-scene-overview-pie.png"
+  },
+  "at_t_600.0": {
+   "missions": 10,
+   "throughput_hud": "60 /h"
+  }
+ },
+ "emissive_test": "EmissiveStrength 12 (PIE-only test) washed the strips toward white in the overview; kept 3 (no change to assets)"
+}

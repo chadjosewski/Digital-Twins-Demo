@@ -1,0 +1,187 @@
+{
+ "requirement": "GDD performance line: capture bursts may dip but must not freeze for more than 100 ms (TWIN_CAPTURE_PERF max_dt_ms <= 100)",
+ "result": "NOT MET - documented deviation, user-accepted (PERF time-box ended 07:05 EDT 2026-10-15)",
+ "final_dedicated_burst": {
+  "session": "Saved/SyntheticData/20261015_073428_457",
+  "max_dt_ms": 139.949199,
+  "frames": 737,
+  "seconds": 9.78398,
+  "mean_fps": 75.3,
+  "frames_over_50ms": 8,
+  "frames_over_100ms": 4,
+  "check_capture": "7/7 PASS",
+  "conditions": "PIE new window 1920x1083, FeedMode CsvLive, burst started with ke * StartBurst, no screenshots, no MCP polling or Python tick callbacks during the burst, PIE window foreground"
+ },
+ "capture_off_pie_fps": [
+  {
+   "fps": 82.77,
+   "seconds": 8.01,
+   "frames": 663,
+   "max_dt_ms": 134.4,
+   "viewport": "1920x1083",
+   "time_utc": "2026-10-15 11:34:01"
+  },
+  {
+   "fps": 92.06,
+   "seconds": 6.007,
+   "frames": 553,
+   "max_dt_ms": 79.2,
+   "viewport": "1920x1083",
+   "time_utc": "2026-10-15 10:52:04"
+  }
+ ],
+ "throttle_cpu_when_not_foreground": "bThrottleCPUWhenNotForeground was already false (EditorPerformanceSettings CDO); left unchanged",
+ "summary_all_comparable_bursts": {
+  "best_max_dt_ms": 51.7,
+  "median_max_dt_ms": 220.3,
+  "worst_max_dt_ms": 555.3,
+  "mean_fps_range": [
+   60.4,
+   80.4
+  ],
+  "count": 16
+ },
+ "runs_final_config": [
+  {
+   "session": "bench burst 1",
+   "max_dt_ms": 238.8,
+   "frames": 624,
+   "seconds": 9.799,
+   "mean_fps": 63.7
+  },
+  {
+   "session": "bench burst 2",
+   "max_dt_ms": 286.6,
+   "frames": 787,
+   "seconds": 9.789,
+   "mean_fps": 80.4
+  },
+  {
+   "session": "bench burst 3",
+   "max_dt_ms": 151.3,
+   "frames": 781,
+   "seconds": 9.788,
+   "mean_fps": 79.8
+  },
+  {
+   "session": "20261015_062440_321 (bench burst 4)",
+   "max_dt_ms": 156.0,
+   "frames": 744,
+   "seconds": 9.8,
+   "mean_fps": 75.9
+  },
+  {
+   "session": "20261015_062549_881 (Insights trace recording)",
+   "max_dt_ms": 119.1,
+   "frames": 750,
+   "seconds": 9.791,
+   "mean_fps": 76.6
+  },
+  {
+   "session": "20261015_071300_142 (real C key + 2 screenshots)",
+   "max_dt_ms": 333.8,
+   "frames": 690,
+   "seconds": 9.832,
+   "mean_fps": 70.2
+  },
+  {
+   "session": "20261015_073428_457 (FINAL dedicated)",
+   "max_dt_ms": 139.9,
+   "frames": 737,
+   "seconds": 9.784,
+   "mean_fps": 75.3
+  }
+ ],
+ "runs_initial_config": [
+  {
+   "max_dt_ms": 239.9,
+   "frames": 712,
+   "seconds": 9.819,
+   "mean_fps": 72.5
+  },
+  {
+   "max_dt_ms": 110.3,
+   "frames": 737,
+   "seconds": 9.787,
+   "mean_fps": 75.3
+  },
+  {
+   "max_dt_ms": 142.5,
+   "frames": 708,
+   "seconds": 9.785,
+   "mean_fps": 72.4
+  },
+  {
+   "max_dt_ms": 555.3,
+   "frames": 622,
+   "seconds": 10.306,
+   "note": "real C key + window click",
+   "mean_fps": 60.4
+  },
+  {
+   "max_dt_ms": 249.4,
+   "frames": 614,
+   "seconds": 9.816,
+   "note": "csvprofile on",
+   "mean_fps": 62.6
+  },
+  {
+   "max_dt_ms": 51.7,
+   "frames": 774,
+   "seconds": 9.793,
+   "mean_fps": 79.0
+  },
+  {
+   "max_dt_ms": 253.7,
+   "frames": 712,
+   "seconds": 9.795,
+   "note": "1 screenshot",
+   "mean_fps": 72.7
+  },
+  {
+   "max_dt_ms": 220.0,
+   "frames": 787,
+   "seconds": 9.809,
+   "note": "real C key + 2 screenshots",
+   "mean_fps": 80.2
+  },
+  {
+   "max_dt_ms": 220.3,
+   "frames": 648,
+   "seconds": 9.84,
+   "mean_fps": 65.9
+  }
+ ],
+ "runs_experiment_rgb_lumen_off_reverted": [
+  {
+   "max_dt_ms": 470.9,
+   "frames": 633,
+   "seconds": 10.074,
+   "mean_fps": 62.8
+  },
+  {
+   "max_dt_ms": 693.1,
+   "frames": 624,
+   "seconds": 10.09,
+   "mean_fps": 61.8
+  },
+  {
+   "max_dt_ms": 447.3,
+   "frames": 656,
+   "seconds": 9.851,
+   "mean_fps": 66.6
+  }
+ ],
+ "root_cause": "Game-thread stalls in the synchronous label write UTwinCsvLibrary::SaveStringToFile during bursts (stat dumphitches: 50-195 ms per call, finding of the parallel M5 instance; endpoint protection Malwarebytes/NordVPN scanning each newly created file in Saved/SyntheticData). GPU readback for ExportToDisk ~3 ms. Isolated label writes outside a burst measured 0.4-1.2 ms (30 writes). The editor also hitches with capture off (max frame dt 79-134 ms over 6-8 s), so part of max_dt is environmental.",
+ "mitigations_tried": [
+  "SC_Mask: Lumen GI and reflections overridden to None; show flags DynamicShadows, AmbientOcclusion, Fog, VolumetricFog off (in addition to the R7 list). KEPT: mask stays byte-exact (0 off-palette px); no measurable change in max_dt.",
+  "SC_RGB: Lumen GI and reflections overridden to None. REVERTED: max_dt got worse (447-693 ms) and the RGB look changes.",
+  "BeginPlay warm-up CaptureScene on both captures (first-capture view-state allocation moved out of the burst). KEPT.",
+  "ExportToDisk is PNG with bAsync=true (no synchronous ExportRenderTarget)."
+ ],
+ "follow_ups": [
+  "C++: make the label write asynchronous (queue JSON strings and write them on a worker thread, or batch per burst)",
+  "User-side: antivirus / endpoint-protection exclusion for E:/_unreal_repos/SAS_DT_Demo/Saved/SyntheticData (set by the user, not by an agent)",
+  "Re-measure in a Standalone/-game run, where editor hitches are absent"
+ ]
+}

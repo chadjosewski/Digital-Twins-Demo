@@ -1,0 +1,1361 @@
+{
+  "tool": "check_capture",
+  "session": "E:\\_unreal_repos\\SAS_DT_Demo\\Saved\\SyntheticData\\20261015_071300_142",
+  "expect": 50,
+  "ok": true,
+  "elapsed_s": 7.59,
+  "checks": [
+    {
+      "name": "COUNTS",
+      "ok": true,
+      "summary": "rgb=50 mask=50 labels=50 (expect 50), indices 000000..000049, identical index sets",
+      "details": {
+        "counts": {
+          "rgb": 50,
+          "mask": 50,
+          "labels": 50
+        },
+        "expect": 50,
+        "missing": {
+          "rgb": [],
+          "mask": [],
+          "labels": []
+        },
+        "unexpected": {
+          "rgb": [],
+          "mask": [],
+          "labels": []
+        },
+        "missing_dirs": []
+      }
+    },
+    {
+      "name": "DATASET",
+      "ok": true,
+      "summary": "session='20261015_071300_142' frames=50 rate_hz=5 1280x720 hfov=90 palette=7 classes (R7)",
+      "details": {
+        "errors": []
+      }
+    },
+    {
+      "name": "LABELS",
+      "ok": true,
+      "summary": "50/50 labels valid; max |err| vs F4 fx=0.0000 fy=0.0000 cx=0.0000 cy=0.0000 (tol 0.01)",
+      "details": {
+        "valid": 50,
+        "files": 50,
+        "max_abs_error": {
+          "fx": 1.1368683772161603e-13,
+          "fy": 1.1368683772161603e-13,
+          "cx": 0.0,
+          "cy": 0.0
+        },
+        "errors": {}
+      }
+    },
+    {
+      "name": "PALETTE",
+      "ok": true,
+      "summary": "off-palette=0 px over 50 decoded masks; 0:background=9149500 1:floor=21989956 2:wall=9246750 3:rack=1414700 4:pallet=147850 5:load=4080350 6:AGV=50894",
+      "details": {
+        "palette_source": "dataset.json",
+        "class_px": {
+          "0:background": 9149500,
+          "1:floor": 21989956,
+          "2:wall": 9246750,
+          "3:rack": 1414700,
+          "4:pallet": 147850,
+          "5:load": 4080350,
+          "6:AGV": 50894
+        },
+        "off_palette_px": 0,
+        "off_palette_frames": [],
+        "decode_errors": []
+      }
+    },
+    {
+      "name": "SIZES",
+      "ok": true,
+      "summary": "50 rgb + 50 mask PNGs checked, 0 frame(s) with size problems",
+      "details": {
+        "mismatches": [],
+        "png_errors": []
+      }
+    },
+    {
+      "name": "AGV_OVERLAP",
+      "ok": true,
+      "summary": "50/50 frames judged (0 not judged), 0 failed; worst frame 000049: 1764/1764 AGV px inside bbox [710, 424, 810, 516] (100.0%, need >= 95%, margin 12 px)",
+      "details": {
+        "judged": 50,
+        "failed": 0,
+        "not_judged": 0,
+        "margin_px": 12.0,
+        "inside_min": 0.95,
+        "worst_frame": "000049",
+        "frames": [
+          {
+            "frame": "000000",
+            "visible": true,
+            "centre_uv": [
+              580.76,
+              313.54
+            ],
+            "bbox": [
+              555.1,
+              297.38,
+              606.9,
+              330.82
+            ],
+            "bbox_px": [
+              543,
+              285,
+              619,
+              343
+            ],
+            "agv_px": 587,
+            "judged": true,
+            "inside_px": 587,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000001",
+            "visible": true,
+            "centre_uv": [
+              585.38,
+              315.9
+            ],
+            "bbox": [
+              559.47,
+              299.54,
+              611.77,
+              333.41
+            ],
+            "bbox_px": [
+              547,
+              287,
+              624,
+              346
+            ],
+            "agv_px": 593,
+            "judged": true,
+            "inside_px": 593,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000002",
+            "visible": true,
+            "centre_uv": [
+              590.01,
+              318.36
+            ],
+            "bbox": [
+              563.84,
+              301.78,
+              616.68,
+              336.12
+            ],
+            "bbox_px": [
+              551,
+              289,
+              629,
+              349
+            ],
+            "agv_px": 611,
+            "judged": true,
+            "inside_px": 611,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000003",
+            "visible": true,
+            "centre_uv": [
+              594.42,
+              320.56
+            ],
+            "bbox": [
+              568.01,
+              303.79,
+              621.33,
+              338.53
+            ],
+            "bbox_px": [
+              556,
+              291,
+              634,
+              351
+            ],
+            "agv_px": 627,
+            "judged": true,
+            "inside_px": 627,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000004",
+            "visible": true,
+            "centre_uv": [
+              599.06,
+              323.07
+            ],
+            "bbox": [
+              572.39,
+              306.08,
+              626.25,
+              341.3
+            ],
+            "bbox_px": [
+              560,
+              294,
+              639,
+              354
+            ],
+            "agv_px": 638,
+            "judged": true,
+            "inside_px": 638,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000005",
+            "visible": true,
+            "centre_uv": [
+              603.69,
+              325.41
+            ],
+            "bbox": [
+              576.76,
+              308.21,
+              631.13,
+              343.87
+            ],
+            "bbox_px": [
+              564,
+              296,
+              644,
+              356
+            ],
+            "agv_px": 653,
+            "judged": true,
+            "inside_px": 653,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000006",
+            "visible": true,
+            "centre_uv": [
+              608.29,
+              327.86
+            ],
+            "bbox": [
+              581.1,
+              310.44,
+              636.0,
+              346.57
+            ],
+            "bbox_px": [
+              569,
+              298,
+              649,
+              359
+            ],
+            "agv_px": 666,
+            "judged": true,
+            "inside_px": 666,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000007",
+            "visible": true,
+            "centre_uv": [
+              613.01,
+              330.36
+            ],
+            "bbox": [
+              585.56,
+              312.71,
+              641.02,
+              349.32
+            ],
+            "bbox_px": [
+              573,
+              300,
+              654,
+              362
+            ],
+            "agv_px": 678,
+            "judged": true,
+            "inside_px": 678,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000008",
+            "visible": true,
+            "centre_uv": [
+              617.92,
+              332.96
+            ],
+            "bbox": [
+              590.19,
+              315.08,
+              646.27,
+              352.19
+            ],
+            "bbox_px": [
+              578,
+              303,
+              659,
+              365
+            ],
+            "agv_px": 698,
+            "judged": true,
+            "inside_px": 698,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000009",
+            "visible": true,
+            "centre_uv": [
+              623.03,
+              335.46
+            ],
+            "bbox": [
+              595.02,
+              317.35,
+              651.71,
+              354.95
+            ],
+            "bbox_px": [
+              583,
+              305,
+              664,
+              367
+            ],
+            "agv_px": 712,
+            "judged": true,
+            "inside_px": 712,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000010",
+            "visible": true,
+            "centre_uv": [
+              628.04,
+              338.18
+            ],
+            "bbox": [
+              599.74,
+              319.81,
+              657.08,
+              357.94
+            ],
+            "bbox_px": [
+              587,
+              307,
+              670,
+              370
+            ],
+            "agv_px": 735,
+            "judged": true,
+            "inside_px": 735,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000011",
+            "visible": true,
+            "centre_uv": [
+              632.95,
+              340.78
+            ],
+            "bbox": [
+              604.37,
+              322.18,
+              662.33,
+              360.81
+            ],
+            "bbox_px": [
+              592,
+              310,
+              675,
+              373
+            ],
+            "agv_px": 748,
+            "judged": true,
+            "inside_px": 748,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000012",
+            "visible": true,
+            "centre_uv": [
+              638.04,
+              343.41
+            ],
+            "bbox": [
+              609.17,
+              324.56,
+              667.77,
+              363.72
+            ],
+            "bbox_px": [
+              597,
+              312,
+              680,
+              376
+            ],
+            "agv_px": 764,
+            "judged": true,
+            "inside_px": 764,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000013",
+            "visible": true,
+            "centre_uv": [
+              645.93,
+              347.45
+            ],
+            "bbox": [
+              616.61,
+              328.22,
+              676.21,
+              368.19
+            ],
+            "bbox_px": [
+              604,
+              316,
+              689,
+              381
+            ],
+            "agv_px": 793,
+            "judged": true,
+            "inside_px": 793,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000014",
+            "visible": true,
+            "centre_uv": [
+              648.8,
+              349.04
+            ],
+            "bbox": [
+              619.31,
+              329.66,
+              679.29,
+              369.94
+            ],
+            "bbox_px": [
+              607,
+              317,
+              692,
+              382
+            ],
+            "agv_px": 804,
+            "judged": true,
+            "inside_px": 804,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000015",
+            "visible": true,
+            "centre_uv": [
+              654.07,
+              351.7
+            ],
+            "bbox": [
+              624.29,
+              332.08,
+              684.93,
+              372.9
+            ],
+            "bbox_px": [
+              612,
+              320,
+              697,
+              385
+            ],
+            "agv_px": 820,
+            "judged": true,
+            "inside_px": 820,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000016",
+            "visible": true,
+            "centre_uv": [
+              657.88,
+              353.79
+            ],
+            "bbox": [
+              627.87,
+              333.97,
+              689.03,
+              375.21
+            ],
+            "bbox_px": [
+              615,
+              321,
+              702,
+              388
+            ],
+            "agv_px": 832,
+            "judged": true,
+            "inside_px": 832,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000017",
+            "visible": true,
+            "centre_uv": [
+              661.89,
+              355.89
+            ],
+            "bbox": [
+              631.65,
+              335.86,
+              693.32,
+              377.53
+            ],
+            "bbox_px": [
+              619,
+              323,
+              706,
+              390
+            ],
+            "agv_px": 848,
+            "judged": true,
+            "inside_px": 848,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000018",
+            "visible": true,
+            "centre_uv": [
+              666.04,
+              358.12
+            ],
+            "bbox": [
+              635.55,
+              337.88,
+              697.78,
+              380.0
+            ],
+            "bbox_px": [
+              623,
+              325,
+              710,
+              393
+            ],
+            "agv_px": 858,
+            "judged": true,
+            "inside_px": 858,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000019",
+            "visible": true,
+            "centre_uv": [
+              668.77,
+              359.42
+            ],
+            "bbox": [
+              638.14,
+              339.05,
+              700.69,
+              381.45
+            ],
+            "bbox_px": [
+              626,
+              327,
+              713,
+              394
+            ],
+            "agv_px": 880,
+            "judged": true,
+            "inside_px": 880,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000020",
+            "visible": true,
+            "centre_uv": [
+              671.7,
+              360.95
+            ],
+            "bbox": [
+              640.89,
+              340.44,
+              703.84,
+              383.15
+            ],
+            "bbox_px": [
+              628,
+              328,
+              716,
+              396
+            ],
+            "agv_px": 889,
+            "judged": true,
+            "inside_px": 889,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000021",
+            "visible": true,
+            "centre_uv": [
+              674.03,
+              362.22
+            ],
+            "bbox": [
+              643.64,
+              341.47,
+              705.87,
+              384.7
+            ],
+            "bbox_px": [
+              631,
+              329,
+              718,
+              397
+            ],
+            "agv_px": 884,
+            "judged": true,
+            "inside_px": 884,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000022",
+            "visible": true,
+            "centre_uv": [
+              676.38,
+              363.66
+            ],
+            "bbox": [
+              647.2,
+              342.64,
+              707.21,
+              386.45
+            ],
+            "bbox_px": [
+              635,
+              330,
+              720,
+              399
+            ],
+            "agv_px": 884,
+            "judged": true,
+            "inside_px": 884,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000023",
+            "visible": true,
+            "centre_uv": [
+              678.16,
+              365.2
+            ],
+            "bbox": [
+              650.46,
+              344.04,
+              707.65,
+              388.15
+            ],
+            "bbox_px": [
+              638,
+              332,
+              720,
+              401
+            ],
+            "agv_px": 888,
+            "judged": true,
+            "inside_px": 888,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000024",
+            "visible": true,
+            "centre_uv": [
+              679.95,
+              366.72
+            ],
+            "bbox": [
+              653.94,
+              345.57,
+              707.84,
+              389.67
+            ],
+            "bbox_px": [
+              641,
+              333,
+              720,
+              402
+            ],
+            "agv_px": 875,
+            "judged": true,
+            "inside_px": 875,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000025",
+            "visible": true,
+            "centre_uv": [
+              681.34,
+              368.35
+            ],
+            "bbox": [
+              656.35,
+              347.18,
+              708.27,
+              391.29
+            ],
+            "bbox_px": [
+              644,
+              335,
+              721,
+              404
+            ],
+            "agv_px": 879,
+            "judged": true,
+            "inside_px": 879,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000026",
+            "visible": true,
+            "centre_uv": [
+              683.79,
+              371.85
+            ],
+            "bbox": [
+              658.47,
+              350.33,
+              711.09,
+              395.18
+            ],
+            "bbox_px": [
+              646,
+              338,
+              724,
+              408
+            ],
+            "agv_px": 902,
+            "judged": true,
+            "inside_px": 902,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000027",
+            "visible": true,
+            "centre_uv": [
+              684.43,
+              372.72
+            ],
+            "bbox": [
+              659.03,
+              351.12,
+              711.84,
+              396.15
+            ],
+            "bbox_px": [
+              647,
+              339,
+              724,
+              409
+            ],
+            "agv_px": 911,
+            "judged": true,
+            "inside_px": 911,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000028",
+            "visible": true,
+            "centre_uv": [
+              686.72,
+              375.39
+            ],
+            "bbox": [
+              661.04,
+              353.52,
+              714.43,
+              399.12
+            ],
+            "bbox_px": [
+              649,
+              341,
+              727,
+              412
+            ],
+            "agv_px": 925,
+            "judged": true,
+            "inside_px": 925,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000029",
+            "visible": true,
+            "centre_uv": [
+              689.09,
+              378.39
+            ],
+            "bbox": [
+              663.11,
+              356.22,
+              717.14,
+              402.46
+            ],
+            "bbox_px": [
+              651,
+              344,
+              730,
+              415
+            ],
+            "agv_px": 952,
+            "judged": true,
+            "inside_px": 952,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000030",
+            "visible": true,
+            "centre_uv": [
+              691.63,
+              382.04
+            ],
+            "bbox": [
+              665.29,
+              359.5,
+              720.08,
+              406.53
+            ],
+            "bbox_px": [
+              653,
+              347,
+              733,
+              419
+            ],
+            "agv_px": 977,
+            "judged": true,
+            "inside_px": 977,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000031",
+            "visible": true,
+            "centre_uv": [
+              694.78,
+              385.83
+            ],
+            "bbox": [
+              668.06,
+              362.92,
+              723.68,
+              410.77
+            ],
+            "bbox_px": [
+              656,
+              350,
+              736,
+              423
+            ],
+            "agv_px": 1006,
+            "judged": true,
+            "inside_px": 1006,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000032",
+            "visible": true,
+            "centre_uv": [
+              698.11,
+              390.25
+            ],
+            "bbox": [
+              670.95,
+              366.88,
+              727.52,
+              415.7
+            ],
+            "bbox_px": [
+              658,
+              354,
+              740,
+              428
+            ],
+            "agv_px": 1043,
+            "judged": true,
+            "inside_px": 1043,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000033",
+            "visible": true,
+            "centre_uv": [
+              701.61,
+              394.92
+            ],
+            "bbox": [
+              673.98,
+              371.07,
+              731.56,
+              420.92
+            ],
+            "bbox_px": [
+              661,
+              359,
+              744,
+              433
+            ],
+            "agv_px": 1074,
+            "judged": true,
+            "inside_px": 1074,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000034",
+            "visible": true,
+            "centre_uv": [
+              705.25,
+              399.52
+            ],
+            "bbox": [
+              677.15,
+              375.2,
+              735.74,
+              426.08
+            ],
+            "bbox_px": [
+              665,
+              363,
+              748,
+              439
+            ],
+            "agv_px": 1113,
+            "judged": true,
+            "inside_px": 1113,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000035",
+            "visible": true,
+            "centre_uv": [
+              708.92,
+              404.27
+            ],
+            "bbox": [
+              680.32,
+              379.45,
+              739.97,
+              431.4
+            ],
+            "bbox_px": [
+              668,
+              367,
+              752,
+              444
+            ],
+            "agv_px": 1152,
+            "judged": true,
+            "inside_px": 1152,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000036",
+            "visible": true,
+            "centre_uv": [
+              712.88,
+              409.3
+            ],
+            "bbox": [
+              683.76,
+              383.95,
+              744.53,
+              437.04
+            ],
+            "bbox_px": [
+              671,
+              371,
+              757,
+              450
+            ],
+            "agv_px": 1189,
+            "judged": true,
+            "inside_px": 1189,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000037",
+            "visible": true,
+            "centre_uv": [
+              716.78,
+              414.45
+            ],
+            "bbox": [
+              687.13,
+              388.55,
+              749.05,
+              442.83
+            ],
+            "bbox_px": [
+              675,
+              376,
+              762,
+              455
+            ],
+            "agv_px": 1238,
+            "judged": true,
+            "inside_px": 1238,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000038",
+            "visible": true,
+            "centre_uv": [
+              720.87,
+              419.75
+            ],
+            "bbox": [
+              690.66,
+              393.27,
+              753.78,
+              448.79
+            ],
+            "bbox_px": [
+              678,
+              381,
+              766,
+              461
+            ],
+            "agv_px": 1285,
+            "judged": true,
+            "inside_px": 1285,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000039",
+            "visible": true,
+            "centre_uv": [
+              726.55,
+              427.22
+            ],
+            "bbox": [
+              695.56,
+              399.93,
+              760.37,
+              457.2
+            ],
+            "bbox_px": [
+              683,
+              387,
+              773,
+              470
+            ],
+            "agv_px": 1348,
+            "judged": true,
+            "inside_px": 1348,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000040",
+            "visible": true,
+            "centre_uv": [
+              729.03,
+              430.38
+            ],
+            "bbox": [
+              697.7,
+              402.75,
+              763.25,
+              460.78
+            ],
+            "bbox_px": [
+              685,
+              390,
+              776,
+              473
+            ],
+            "agv_px": 1379,
+            "judged": true,
+            "inside_px": 1379,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000041",
+            "visible": true,
+            "centre_uv": [
+              733.46,
+              436.05
+            ],
+            "bbox": [
+              701.52,
+              407.79,
+              768.38,
+              467.18
+            ],
+            "bbox_px": [
+              689,
+              395,
+              781,
+              480
+            ],
+            "agv_px": 1435,
+            "judged": true,
+            "inside_px": 1435,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000042",
+            "visible": true,
+            "centre_uv": [
+              737.39,
+              441.35
+            ],
+            "bbox": [
+              704.89,
+              412.49,
+              772.98,
+              473.17
+            ],
+            "bbox_px": [
+              692,
+              400,
+              785,
+              486
+            ],
+            "agv_px": 1484,
+            "judged": true,
+            "inside_px": 1484,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000043",
+            "visible": true,
+            "centre_uv": [
+              741.47,
+              446.43
+            ],
+            "bbox": [
+              708.41,
+              416.99,
+              777.7,
+              478.92
+            ],
+            "bbox_px": [
+              696,
+              404,
+              790,
+              491
+            ],
+            "agv_px": 1540,
+            "judged": true,
+            "inside_px": 1540,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000044",
+            "visible": true,
+            "centre_uv": [
+              745.17,
+              451.27
+            ],
+            "bbox": [
+              711.58,
+              421.28,
+              782.03,
+              484.41
+            ],
+            "bbox_px": [
+              699,
+              409,
+              795,
+              497
+            ],
+            "agv_px": 1585,
+            "judged": true,
+            "inside_px": 1585,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000045",
+            "visible": true,
+            "centre_uv": [
+              748.71,
+              455.54
+            ],
+            "bbox": [
+              714.64,
+              425.06,
+              786.12,
+              489.26
+            ],
+            "bbox_px": [
+              702,
+              413,
+              799,
+              502
+            ],
+            "agv_px": 1631,
+            "judged": true,
+            "inside_px": 1631,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000046",
+            "visible": true,
+            "centre_uv": [
+              751.59,
+              459.5
+            ],
+            "bbox": [
+              717.09,
+              428.56,
+              789.51,
+              493.75
+            ],
+            "bbox_px": [
+              705,
+              416,
+              802,
+              506
+            ],
+            "agv_px": 1672,
+            "judged": true,
+            "inside_px": 1672,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000047",
+            "visible": true,
+            "centre_uv": [
+              754.43,
+              463.05
+            ],
+            "bbox": [
+              719.53,
+              431.7,
+              792.81,
+              497.79
+            ],
+            "bbox_px": [
+              707,
+              419,
+              805,
+              510
+            ],
+            "agv_px": 1705,
+            "judged": true,
+            "inside_px": 1705,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000048",
+            "visible": true,
+            "centre_uv": [
+              756.52,
+              465.86
+            ],
+            "bbox": [
+              721.31,
+              434.18,
+              795.26,
+              500.99
+            ],
+            "bbox_px": [
+              709,
+              422,
+              808,
+              513
+            ],
+            "agv_px": 1740,
+            "judged": true,
+            "inside_px": 1740,
+            "inside_frac": 1.0,
+            "ok": true
+          },
+          {
+            "frame": "000049",
+            "visible": true,
+            "centre_uv": [
+              758.45,
+              468.38
+            ],
+            "bbox": [
+              722.96,
+              436.4,
+              797.52,
+              503.86
+            ],
+            "bbox_px": [
+              710,
+              424,
+              810,
+              516
+            ],
+            "agv_px": 1764,
+            "judged": true,
+            "inside_px": 1764,
+            "inside_frac": 1.0,
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "TIMING",
+      "ok": true,
+      "summary": "rgb mtime span 9.98 s over 50 files (allowed 7..15 s)",
+      "details": {
+        "span_s": 9.978076457977295,
+        "span_min": 7.0,
+        "span_max": 15.0
+      }
+    }
+  ]
+}

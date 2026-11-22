@@ -1,0 +1,9 @@
+check_capture: E:\_unreal_repos\SAS_DT_Demo\Saved\SyntheticData\20261015_092731_560 (expect 50)
+PASS COUNTS      rgb=50 mask=50 labels=50 (expect 50), indices 000000..000049, identical index sets
+PASS DATASET     session='20261015_092731_560' frames=50 rate_hz=5 1280x720 hfov=90 palette=7 classes (R7)
+PASS LABELS      50/50 labels valid; max |err| vs F4 fx=0.0000 fy=0.0000 cx=0.0000 cy=0.0000 (tol 0.01)
+PASS PALETTE     off-palette=0 px over 50 decoded masks; 0:background=9149500 1:floor=21996594 2:wall=9246750 3:rack=1414700 4:pallet=147850 5:load=4080350 6:AGV=44256
+PASS SIZES       50 rgb + 50 mask PNGs checked, 0 frame(s) with size problems
+PASS AGV_OVERLAP 50/50 frames judged (0 not judged), 0 failed; worst frame 000049: 1543/1543 AGV px inside bbox [696, 405, 791, 493] (100.0%, need >= 95%, margin 12 px)
+PASS TIMING      rgb mtime span 17.30 s over 50 files (allowed 0..100000 s)
+RESULT PASS (7/7 checks passed) in 7.9 s

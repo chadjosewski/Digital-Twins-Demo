@@ -1,0 +1,674 @@
+{
+  "assets": [
+    {
+      "name": "SM_AGV",
+      "file": "SM_AGV.usdc",
+      "source": "procedural",
+      "bbox_m": [
+        1.2,
+        0.8,
+        0.3
+      ],
+      "bbox_min_m": [
+        -0.6,
+        -0.4,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.6,
+        0.4,
+        0.3
+      ],
+      "pivot": "Chassis center on the floor (0,0,0); front = +X; wheel prims pivot at their axle centers (+-0.42, +-0.355, 0.075) and spin about local Y; LiftPlate rests at z 0.27-0.30, translate +Z to lift",
+      "materials": [
+        "M_AGV_Body",
+        "M_AGV_Bumper",
+        "M_AGV_EStop",
+        "M_AGV_Hub",
+        "M_AGV_LiftPlate",
+        "M_AGV_Light",
+        "M_AGV_Sensor",
+        "M_AGV_Status",
+        "M_AGV_Tire"
+      ],
+      "textures": [],
+      "prims": [
+        "/SM_AGV/Chassis",
+        "/SM_AGV/LiftPlate",
+        "/SM_AGV/Wheel_FL",
+        "/SM_AGV/Wheel_FR",
+        "/SM_AGV/Wheel_RL",
+        "/SM_AGV/Wheel_RR"
+      ],
+      "default_prim": "SM_AGV",
+      "up_axis": "Z",
+      "meters_per_unit": 1.0,
+      "notes": "Procedural low latent-lift AMR. Separate Mesh prims: Chassis, LiftPlate, Wheel_FL/FR/RL/RR. Status strip uses its own material slot M_AGV_Status (emissive teal) for runtime color changes.",
+      "target_m": [
+        1.2,
+        0.8,
+        0.3
+      ]
+    },
+    {
+      "name": "SM_Barricade",
+      "file": "SM_Barricade.usdc",
+      "source": "kenney:retro-urban-kit/detail-barrier-type-a.glb",
+      "bbox_m": [
+        1.2,
+        0.3714,
+        1.1085
+      ],
+      "bbox_min_m": [
+        -0.6,
+        -0.1857,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.6,
+        0.1857,
+        1.1085
+      ],
+      "pivot": "bottom-center on floor (0,0,0); length along +X",
+      "materials": [
+        "M_Kenney_RetroUrbanKit_Metal",
+        "M_Kenney_RetroUrbanKit_Signs"
+      ],
+      "textures": [
+        "./textures/T_Kenney_RetroUrbanKit_Metal.png",
+        "./textures/T_Kenney_RetroUrbanKit_Signs.png"
+      ],
+      "prims": [
+        "/SM_Barricade/SM_Barricade"
+      ],
+      "default_prim": "SM_Barricade",
+      "up_axis": "Z",
+      "meters_per_unit": 1.0,
+      "notes": "Optional extra. Kenney Retro Urban striped barricade, 1.2 m long (uniform scale).",
+      "target_m": [
+        1.2,
+        0.4,
+        1.1
+      ],
+      "license": "CC0 1.0 - retro-urban-kit/License.txt"
+    },
+    {
+      "name": "SM_Bollard",
+      "file": "SM_Bollard.usdc",
+      "source": "procedural",
+      "bbox_m": [
+        0.26,
+        0.26,
+        1.0
+      ],
+      "bbox_min_m": [
+        -0.13,
+        -0.13,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.13,
+        0.13,
+        1.0
+      ],
+      "pivot": "bottom-center on floor (0,0,0)",
+      "materials": [
+        "M_Bollard_Black",
+        "M_Bollard_Yellow"
+      ],
+      "textures": [],
+      "prims": [
+        "/SM_Bollard/SM_Bollard"
+      ],
+      "default_prim": "SM_Bollard",
+      "up_axis": "Z",
+      "meters_per_unit": 1.0,
+      "notes": "Optional extra. Procedural yellow/black safety bollard on a base plate.",
+      "target_m": [
+        0.26,
+        0.26,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Box_Medium",
+      "file": "SM_Box_Medium.usdc",
+      "source": "kenney:factory-kit/box-small.glb",
+      "bbox_m": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "bbox_min_m": [
+        -0.3,
+        -0.3,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.3,
+        0.3,
+        0.6
+      ],
+      "pivot": "bottom-center on floor (0,0,0); length along +X",
+      "materials": [
+        "M_Kenney_FactoryKit_Colormap"
+      ],
+      "textures": [
+        "./textures/T_Kenney_FactoryKit_Colormap.png"
+      ],
+      "prims": [
+        "/SM_Box_Medium/SM_Box_Medium"
+      ],
+      "default_prim": "SM_Box_Medium",
+      "up_axis": "Z",
+      "meters_per_unit": 1.0,
+      "notes": "Kenney Factory Kit taped cardboard box fitted to a 0.6 m cube (same source as SM_Box_Small; box-large/box-wide are flat 2:1 boxes).",
+      "target_m": [
+        0.6,
+        0.6,
+        0.6
+      ],
+      "license": "CC0 1.0 - factory-kit/License.txt"
+    },
+    {
+      "name": "SM_Box_Small",
+      "file": "SM_Box_Small.usdc",
+      "source": "kenney:factory-kit/box-small.glb",
+      "bbox_m": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "bbox_min_m": [
+        -0.2,
+        -0.2,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.2,
+        0.2,
+        0.4
+      ],
+      "pivot": "bottom-center on floor (0,0,0); length along +X",
+      "materials": [
+        "M_Kenney_FactoryKit_Colormap"
+      ],
+      "textures": [
+        "./textures/T_Kenney_FactoryKit_Colormap.png"
+      ],
+      "prims": [
+        "/SM_Box_Small/SM_Box_Small"
+      ],
+      "default_prim": "SM_Box_Small",
+      "up_axis": "Z",
+      "meters_per_unit": 1.0,
+      "notes": "Kenney Factory Kit taped cardboard box (0.595x0.5x0.55 source) fitted to a 0.4 m cube.",
+      "target_m": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "license": "CC0 1.0 - factory-kit/License.txt"
+    },
+    {
+      "name": "SM_Charger",
+      "file": "SM_Charger.usdc",
+      "source": "procedural",
+      "bbox_m": [
+        0.6,
+        0.3,
+        1.0
+      ],
+      "bbox_min_m": [
+        -0.3,
+        -0.15,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.3,
+        0.15,
+        1.0
+      ],
+      "pivot": "bottom-center on floor (0,0,0); width along X, contacts face -Y at z=0.16",
+      "materials": [
+        "M_Charger_Accent",
+        "M_Charger_Body",
+        "M_Charger_Contacts",
+        "M_Charger_Dark",
+        "M_Charger_Screen",
+        "M_Charger_Status"
+      ],
+      "textures": [],
+      "prims": [
+        "/SM_Charger/SM_Charger"
+      ],
+      "default_prim": "SM_Charger",
+      "up_axis": "Z",
+      "meters_per_unit": 1.0,
+      "notes": "Procedural standing charging station: cabinet, screen, emissive status LED (M_Charger_Status), copper contacts on an arm at AGV bumper height facing -Y.",
+      "target_m": [
+        0.6,
+        0.3,
+        1.0
+      ]
+    },
+    {
+      "name": "SM_Conveyor_Straight",
+      "file": "SM_Conveyor_Straight.usdc",
+      "source": "kenney:factory-kit/conveyor-long-sides.glb",
+      "bbox_m": [
+        2.0,
+        0.8,
+        0.8
+      ],
+      "bbox_min_m": [
+        -1.0,
+        -0.4,
+        0.0
+      ],
+      "bbox_max_m": [
+        1.0,
+        0.4,
+        0.8
+      ],
+      "pivot": "bottom-center on floor (0,0,0); length along +X",
+      "materials": [
+        "M_Kenney_FactoryKit_Colormap"
+      ],
+      "textures": [
+        "./textures/T_Kenney_FactoryKit_Colormap.png"
+      ],
+      "prims": [
+        "/SM_Conveyor_Straight/SM_Conveyor_Straight"
+      ],
+      "default_prim": "SM_Conveyor_Straight",
+      "up_axis": "Z",
+      "meters_per_unit": 1.0,
+      "notes": "Kenney Factory Kit long conveyor with side rails (2.0x1.0x0.4 source) fitted to 2.0 L x 0.8 W x 0.8 H; belt runs along +X, belt top at z=0.8.",
+      "target_m": [
+        2.0,
+        0.8,
+        0.8
+      ],
+      "license": "CC0 1.0 - factory-kit/License.txt"
+    },
+    {
+      "name": "SM_DockDoor",
+      "file": "SM_DockDoor.usdc",
+      "source": "kenney:factory-kit/door-wide-closed.glb",
+      "bbox_m": [
+        3.0,
+        0.06,
+        3.5
+      ],
+      "bbox_min_m": [
+        -1.5,
+        -0.03,
+        0.0
+      ],
+      "bbox_max_m": [
+        1.5,
+        0.03,
+        3.5
+      ],
+      "pivot": "bottom-center on floor (0,0,0); length along +X",
+      "materials": [
+        "M_Kenney_FactoryKit_Colormap"
+      ],
+      "textures": [
+        "./textures/T_Kenney_FactoryKit_Colormap.png"
+      ],
+      "prims": [
+        "/SM_DockDoor/SM_DockDoor"
+      ],
+      "default_prim": "SM_DockDoor",
+      "up_axis": "Z",
+      "meters_per_unit": 1.0,
+      "notes": "Kenney Factory Kit sectional door panel (closed). Source is a single plane; given 6 cm thickness. 3.0 W (X) x 3.5 H, panel in the XZ plane, front faces -Y. Place flush in a wall opening.",
+      "target_m": [
+        3.0,
+        0.06,
+        3.5
+      ],
+      "license": "CC0 1.0 - factory-kit/License.txt"
+    },
+    {
+      "name": "SM_FireExtinguisher",
+      "file": "SM_FireExtinguisher.usdc",
+      "source": "procedural",
+      "bbox_m": [
+        0.1861,
+        0.189,
+        0.6259
+      ],
+      "bbox_min_m": [
+        -0.085,
+        -0.104,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1011,
+        0.085,
+        0.6259
+      ],
+      "pivot": "bottom-center on floor (0,0,0)",
+      "materials": [
+        "M_Extinguisher_Black",
+        "M_Extinguisher_Chrome",
+        "M_Extinguisher_Red"
+      ],
+      "textures": [],
+      "prims": [
+        "/SM_FireExtinguisher/SM_FireExtinguisher"
+      ],
+      "default_prim": "SM_FireExtinguisher",
+      "up_axis": "Z",
+      "meters_per_unit": 1.0,
+      "notes": "Optional extra. Procedural fire extinguisher.",
+      "target_m": [
+        0.2,
+        0.2,
+        0.62
+      ]
+    },
+    {
+      "name": "SM_Pallet",
+      "file": "SM_Pallet.usdc",
+      "source": "kenney:retro-urban-kit/pallet.glb",
+      "bbox_m": [
+        1.2,
+        1.0,
+        0.144
+      ],
+      "bbox_min_m": [
+        -0.6,
+        -0.5,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.6,
+        0.5,
+        0.144
+      ],
+      "pivot": "bottom-center on floor (0,0,0); length along +X",
+      "materials": [
+        "M_Kenney_RetroUrbanKit_Planks"
+      ],
+      "textures": [
+        "./textures/T_Kenney_RetroUrbanKit_Planks.png"
+      ],
+      "prims": [
+        "/SM_Pallet/SM_Pallet"
+      ],
+      "default_prim": "SM_Pallet",
+      "up_axis": "Z",
+      "meters_per_unit": 1.0,
+      "notes": "Kenney Retro Urban pallet, scaled to EUR pallet 1.2 x 1.0 x 0.144 m.",
+      "target_m": [
+        1.2,
+        1.0,
+        0.144
+      ],
+      "license": "CC0 1.0 - retro-urban-kit/License.txt"
+    },
+    {
+      "name": "SM_PalletLoad",
+      "file": "SM_PalletLoad.usdc",
+      "source": "kenney:factory-kit/box-small.glb + retro-urban-kit/pallet.glb",
+      "bbox_m": [
+        1.2,
+        1.0,
+        1.099
+      ],
+      "bbox_min_m": [
+        -0.6,
+        -0.5,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.6,
+        0.5,
+        1.099
+      ],
+      "pivot": "bottom-center on floor (0,0,0); length along +X",
+      "materials": [
+        "M_Kenney_FactoryKit_Colormap",
+        "M_Kenney_RetroUrbanKit_Planks"
+      ],
+      "textures": [
+        "./textures/T_Kenney_FactoryKit_Colormap.png",
+        "./textures/T_Kenney_RetroUrbanKit_Planks.png"
+      ],
+      "prims": [
+        "/SM_PalletLoad/SM_PalletLoad"
+      ],
+      "default_prim": "SM_PalletLoad",
+      "up_axis": "Z",
+      "meters_per_unit": 1.0,
+      "notes": "Composite: Kenney Retro Urban pallet (1.2x1.0x0.144) + 2 layers of 2x2 Kenney Factory Kit cardboard boxes (0.59x0.49x0.475, top layer turned 90 deg), joined into ONE mesh. What SM_AGV carries.",
+      "target_m": [
+        1.2,
+        1.0,
+        1.104
+      ],
+      "license": "CC0 1.0 - factory-kit/License.txt, retro-urban-kit/License.txt"
+    },
+    {
+      "name": "SM_PalletRack",
+      "file": "SM_PalletRack.usdc",
+      "source": "procedural",
+      "bbox_m": [
+        2.7,
+        1.1,
+        4.8
+      ],
+      "bbox_min_m": [
+        -1.35,
+        -0.55,
+        0.0
+      ],
+      "bbox_max_m": [
+        1.35,
+        0.55,
+        4.8
+      ],
+      "pivot": "bottom-center on floor (0,0,0); bay length along X, aisle faces +-Y",
+      "materials": [
+        "M_Rack_Beam",
+        "M_Rack_Steel",
+        "M_Rack_Upright"
+      ],
+      "textures": [],
+      "prims": [
+        "/SM_PalletRack/SM_PalletRack"
+      ],
+      "default_prim": "SM_PalletRack",
+      "up_axis": "Z",
+      "meters_per_unit": 1.0,
+      "notes": "Procedural single bay: 2 blue upright frames with bracing, orange beams with top at 1.6 and 3.2 m (no beam at floor level, pallets sit on the floor), galvanized pallet support bars.",
+      "target_m": [
+        2.7,
+        1.1,
+        4.8
+      ]
+    },
+    {
+      "name": "SM_StackLight",
+      "file": "SM_StackLight.usdc",
+      "source": "kenney:factory-kit/warning-traffic.glb",
+      "bbox_m": [
+        0.3868,
+        0.3868,
+        1.5
+      ],
+      "bbox_min_m": [
+        -0.1934,
+        -0.1934,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.1934,
+        0.1934,
+        1.5
+      ],
+      "pivot": "bottom-center on floor (0,0,0); length along +X",
+      "materials": [
+        "M_Kenney_FactoryKit_Colormap"
+      ],
+      "textures": [
+        "./textures/T_Kenney_FactoryKit_Colormap.png"
+      ],
+      "prims": [
+        "/SM_StackLight/SM_StackLight"
+      ],
+      "default_prim": "SM_StackLight",
+      "up_axis": "Z",
+      "meters_per_unit": 1.0,
+      "notes": "Optional extra. Kenney Factory Kit signal tower (red/amber/green) on a post, 1.5 m tall. Station status light.",
+      "target_m": [
+        0.4,
+        0.4,
+        1.5
+      ],
+      "license": "CC0 1.0 - factory-kit/License.txt"
+    },
+    {
+      "name": "SM_Station_Drop",
+      "file": "SM_Station_Drop.usdc",
+      "source": "procedural",
+      "bbox_m": [
+        1.6,
+        1.4,
+        0.02
+      ],
+      "bbox_min_m": [
+        -0.8,
+        -0.7,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.8,
+        0.7,
+        0.02
+      ],
+      "pivot": "bottom-center on floor (0,0,0); 2 cm thick pad, chevron points +X (approach direction)",
+      "materials": [
+        "M_FloorMarking_White",
+        "M_Station_Drop"
+      ],
+      "textures": [],
+      "prims": [
+        "/SM_Station_Drop/SM_Station_Drop"
+      ],
+      "default_prim": "SM_Station_Drop",
+      "up_axis": "Z",
+      "meters_per_unit": 1.0,
+      "notes": "Procedural blue painted floor pad with white border, +X chevron and DROP label.",
+      "target_m": [
+        1.6,
+        1.4,
+        0.02
+      ]
+    },
+    {
+      "name": "SM_Station_Pick",
+      "file": "SM_Station_Pick.usdc",
+      "source": "procedural",
+      "bbox_m": [
+        1.6,
+        1.4,
+        0.02
+      ],
+      "bbox_min_m": [
+        -0.8,
+        -0.7,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.8,
+        0.7,
+        0.02
+      ],
+      "pivot": "bottom-center on floor (0,0,0); 2 cm thick pad, chevron points +X (approach direction)",
+      "materials": [
+        "M_FloorMarking_White",
+        "M_Station_Pick"
+      ],
+      "textures": [],
+      "prims": [
+        "/SM_Station_Pick/SM_Station_Pick"
+      ],
+      "default_prim": "SM_Station_Pick",
+      "up_axis": "Z",
+      "meters_per_unit": 1.0,
+      "notes": "Procedural green painted floor pad with white border, +X chevron and PICK label.",
+      "target_m": [
+        1.6,
+        1.4,
+        0.02
+      ]
+    },
+    {
+      "name": "SM_TrafficCone",
+      "file": "SM_TrafficCone.usdc",
+      "source": "kenney:factory-kit/cone.glb",
+      "bbox_m": [
+        0.36,
+        0.36,
+        0.5
+      ],
+      "bbox_min_m": [
+        -0.18,
+        -0.18,
+        0.0
+      ],
+      "bbox_max_m": [
+        0.18,
+        0.18,
+        0.5
+      ],
+      "pivot": "bottom-center on floor (0,0,0); length along +X",
+      "materials": [
+        "M_Kenney_FactoryKit_Colormap"
+      ],
+      "textures": [
+        "./textures/T_Kenney_FactoryKit_Colormap.png"
+      ],
+      "prims": [
+        "/SM_TrafficCone/SM_TrafficCone"
+      ],
+      "default_prim": "SM_TrafficCone",
+      "up_axis": "Z",
+      "meters_per_unit": 1.0,
+      "notes": "Optional extra. Kenney Factory Kit traffic cone, 0.36 x 0.36 x 0.5 m.",
+      "target_m": [
+        0.36,
+        0.36,
+        0.5
+      ],
+      "license": "CC0 1.0 - factory-kit/License.txt"
+    }
+  ],
+  "conventions": {
+    "units": "meters (metersPerUnit 1.0)",
+    "up_axis": "Z",
+    "forward_length_axis": "+X",
+    "pivot_default": "bottom-center on the floor (z=0)",
+    "root_prim": "one root Xform per file named after the asset, set as defaultPrim",
+    "materials": "UsdPreviewSurface (no MaterialX); textures in ./textures/ with relative paths"
+  },
+  "kenney_kits": {
+    "factory-kit": {
+      "title": "Factory Kit 3.0 (remade Conveyor Kit)",
+      "page": "https://kenney.nl/assets/factory-kit",
+      "zip": "https://kenney.nl/media/pages/assets/factory-kit/edaac9d4f6-1777639602/kenney_factory-kit_3.0.zip",
+      "license": "CC0 1.0 (factory-kit/License.txt)"
+    },
+    "retro-urban-kit": {
+      "title": "Retro Urban Kit 2.0",
+      "page": "https://kenney.nl/assets/retro-urban-kit",
+      "zip": "https://kenney.nl/media/pages/assets/retro-urban-kit/8314d4db22-1738147509/kenney_retro-urban-kit.zip",
+      "license": "CC0 1.0 (retro-urban-kit/License.txt)"
+    }
+  }
+}

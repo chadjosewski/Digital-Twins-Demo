@@ -1,0 +1,17 @@
+{
+ "method": "two execute_python calls reading unreal.SystemLibrary.get_frame_count() and time.time(), no screenshots/MCP polling in between",
+ "frames": 2820,
+ "seconds": 32.513,
+ "fps": 86.7,
+ "pie_viewport_px": [
+  1920,
+  1083
+ ],
+ "pie_window": "New Editor Window (PIE), CAM_Overview view target, HUD on",
+ "feed_mode": "CsvLive",
+ "replay_start_t": 540,
+ "capture": "off (no capture rig in level)",
+ "throttle_cpu_when_not_foreground": "False before and after (already False at stage start; left unchanged)",
+ "gdd_target_fps": 60,
+ "pass": true
+}

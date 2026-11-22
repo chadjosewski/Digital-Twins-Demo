@@ -1,0 +1,328 @@
+{
+ "pie_world": "/Game/Twin/Maps/UEDPIE_0_Lvl_Warehouse.Lvl_Warehouse",
+ "actor": "AGV_01",
+ "label": "AGV_01",
+ "location_cm": [
+  -900.0,
+  0.0,
+  -0.5
+ ],
+ "yaw_deg": -16.27773094177246,
+ "expected_colors_from_BP_defaults": {
+  "IdleColor": [
+   0.15,
+   0.15,
+   0.15
+  ],
+  "MovingColor": [
+   0.0,
+   0.08,
+   1.0
+  ],
+  "LoadingColor": [
+   1.0,
+   0.3,
+   0.0
+  ],
+  "UnloadingColor": [
+   0.0,
+   1.0,
+   0.15
+  ],
+  "ChargingColor": [
+   0.0,
+   0.85,
+   1.0
+  ],
+  "FaultColor": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "FaultOffColor": [
+   0.03,
+   0.0,
+   0.0
+  ]
+ },
+ "components_after_BeginPlay": [
+  {
+   "name": "Body",
+   "render_custom_depth": true,
+   "custom_depth_stencil_value": 6,
+   "visible": true,
+   "material0": "MID_BasicShapeMaterial_0",
+   "collision": "<CollisionEnabled.NO_COLLISION: 0>"
+  },
+  {
+   "name": "StatusStrip",
+   "render_custom_depth": true,
+   "custom_depth_stencil_value": 6,
+   "visible": true,
+   "material0": "MID_M_AgvStatus_0",
+   "collision": "<CollisionEnabled.NO_COLLISION: 0>"
+  },
+  {
+   "name": "FrontMarker",
+   "render_custom_depth": true,
+   "custom_depth_stencil_value": 6,
+   "visible": true,
+   "material0": "M_AgvStatus",
+   "collision": "<CollisionEnabled.NO_COLLISION: 0>"
+  },
+  {
+   "name": "Load",
+   "render_custom_depth": true,
+   "custom_depth_stencil_value": 5,
+   "visible": false,
+   "material0": "MID_BasicShapeMaterial_0",
+   "collision": "<CollisionEnabled.NO_COLLISION: 0>"
+  }
+ ],
+ "steps": [
+  {
+   "call": "(BeginPlay only)",
+   "CurrentState": "IDLE",
+   "bBlinkOn": false,
+   "StatusColor": [
+    0.15,
+    0.15,
+    0.15
+   ],
+   "EmissiveStrength": 3.0,
+   "strip_uses_StatusMID": true,
+   "blink_timer_active": false,
+   "blink_timer_interval_s": null,
+   "load_visible": false
+  },
+  {
+   "call": "SetAgvState(\"moving\")",
+   "CurrentState": "MOVING",
+   "bBlinkOn": false,
+   "StatusColor": [
+    0.0,
+    0.08,
+    1.0
+   ],
+   "EmissiveStrength": 3.0,
+   "strip_uses_StatusMID": true,
+   "blink_timer_active": false,
+   "blink_timer_interval_s": null,
+   "load_visible": false
+  },
+  {
+   "call": "SetAgvState(\"LOADING\")",
+   "CurrentState": "LOADING",
+   "bBlinkOn": false,
+   "StatusColor": [
+    1.0,
+    0.3,
+    0.0
+   ],
+   "EmissiveStrength": 3.0,
+   "strip_uses_StatusMID": true,
+   "blink_timer_active": false,
+   "blink_timer_interval_s": null,
+   "load_visible": false
+  },
+  {
+   "call": "SetAgvState(\"Unloading\")",
+   "CurrentState": "UNLOADING",
+   "bBlinkOn": false,
+   "StatusColor": [
+    0.0,
+    1.0,
+    0.15
+   ],
+   "EmissiveStrength": 3.0,
+   "strip_uses_StatusMID": true,
+   "blink_timer_active": false,
+   "blink_timer_interval_s": null,
+   "load_visible": false
+  },
+  {
+   "call": "SetAgvState(\"CHARGING\")",
+   "CurrentState": "CHARGING",
+   "bBlinkOn": false,
+   "StatusColor": [
+    0.0,
+    0.85,
+    1.0
+   ],
+   "EmissiveStrength": 3.0,
+   "strip_uses_StatusMID": true,
+   "blink_timer_active": false,
+   "blink_timer_interval_s": null,
+   "load_visible": false
+  },
+  {
+   "call": "SetAgvState(\"BLOCKED\")",
+   "CurrentState": "BLOCKED",
+   "bBlinkOn": false,
+   "StatusColor": [
+    0.15,
+    0.15,
+    0.15
+   ],
+   "EmissiveStrength": 3.0,
+   "strip_uses_StatusMID": true,
+   "blink_timer_active": false,
+   "blink_timer_interval_s": null,
+   "load_visible": false
+  },
+  {
+   "call": "SetAgvState(\"IDLE\")",
+   "CurrentState": "IDLE",
+   "bBlinkOn": false,
+   "StatusColor": [
+    0.15,
+    0.15,
+    0.15
+   ],
+   "EmissiveStrength": 3.0,
+   "strip_uses_StatusMID": true,
+   "blink_timer_active": false,
+   "blink_timer_interval_s": null,
+   "load_visible": false
+  },
+  {
+   "call": "SetCarrying(true)",
+   "CurrentState": "IDLE",
+   "bBlinkOn": false,
+   "StatusColor": [
+    0.15,
+    0.15,
+    0.15
+   ],
+   "EmissiveStrength": 3.0,
+   "strip_uses_StatusMID": true,
+   "blink_timer_active": false,
+   "blink_timer_interval_s": null,
+   "load_visible": true
+  },
+  {
+   "call": "SetCarrying(false)",
+   "CurrentState": "IDLE",
+   "bBlinkOn": false,
+   "StatusColor": [
+    0.15,
+    0.15,
+    0.15
+   ],
+   "EmissiveStrength": 3.0,
+   "strip_uses_StatusMID": true,
+   "blink_timer_active": false,
+   "blink_timer_interval_s": null,
+   "load_visible": false
+  },
+  {
+   "call": "SetAgvState(\"FAULT\")",
+   "CurrentState": "FAULT",
+   "bBlinkOn": true,
+   "StatusColor": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "EmissiveStrength": 3.0,
+   "strip_uses_StatusMID": true,
+   "blink_timer_active": true,
+   "blink_timer_interval_s": 0.25,
+   "load_visible": false
+  }
+ ],
+ "blink_samples": [
+  {
+   "game_time_s": 55.857,
+   "bBlinkOn": true,
+   "StatusColor": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "timer_elapsed_before_repeat_FAULT": 0.109046,
+   "timer_elapsed_after_repeat_FAULT": 0.109046
+  },
+  {
+   "game_time_s": 65.433,
+   "bBlinkOn": true,
+   "StatusColor": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "timer_elapsed": 0.185034
+  },
+  {
+   "game_time_s": 70.343,
+   "bBlinkOn": true,
+   "StatusColor": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "timer_elapsed": 0.094528
+  },
+  {
+   "game_time_s": 75.307,
+   "bBlinkOn": true,
+   "StatusColor": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "timer_elapsed": 0.058638
+  }
+ ],
+ "fault_blink_per_frame_series": {
+  "how": "Python slate post-tick callback sampled bBlinkOn and StatusColor.R every frame for ~2.6 s of PIE game time while CurrentState=FAULT",
+  "samples": 163,
+  "game_time_span_s": [
+   91.7372,
+   94.3204
+  ],
+  "toggle_times_s": [
+   91.7542,
+   92.01,
+   92.2591,
+   92.5054,
+   92.7589,
+   93.0104,
+   93.26,
+   93.5097,
+   93.7584,
+   94.0124,
+   94.2608
+  ],
+  "toggle_intervals_s": [
+   0.2558,
+   0.2491,
+   0.2463,
+   0.2535,
+   0.2515,
+   0.2496,
+   0.2497,
+   0.2487,
+   0.254,
+   0.2484
+  ],
+  "mean_toggle_interval_s": 0.2507,
+  "blink_frequency_hz": 1.995,
+  "status_color_R_values_seen": [
+   0.03,
+   1.0
+  ]
+ },
+ "checks": {
+  "SetAgvState colours match BP defaults (GDD States table)": true,
+  "unknown state falls back to IDLE colour": true,
+  "case-insensitive state (moving -> MOVING)": true,
+  "FAULT starts 0.25 s looping BlinkTick timer; other states clear it": true,
+  "repeated SetAgvState(FAULT) is a no-op (timer not restarted)": true,
+  "blink ~2 Hz": true,
+  "SetCarrying shows/hides Load": true,
+  "custom depth on all primitives, stencil AGV=6 / Load=5": true,
+  "StatusStrip renders the StatusMID created at BeginPlay": true
+ },
+ "pass": true
+}

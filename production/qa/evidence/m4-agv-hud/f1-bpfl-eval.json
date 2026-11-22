@@ -1,0 +1,210 @@
+{
+  "function": "/Game/Twin/Blueprints/BPFL_TwinMath.MapToWorld",
+  "evaluated_via": "UE Python call_method on BPFL_TwinMath_C CDO (runs the compiled Blueprint bytecode)",
+  "map_to_world": [
+    {
+      "id": "F1_worked_check",
+      "x": 0.0,
+      "y": 1.0,
+      "theta": 1.5707963267948966,
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "psi": 0.0,
+      "bp_location": [
+        0.0,
+        -100.0,
+        0.0
+      ],
+      "bp_yaw": -90.0,
+      "bp_pitch": 0.0,
+      "bp_roll": 0.0
+    },
+    {
+      "id": "F1_worked_check_level_origin",
+      "x": 0.0,
+      "y": 1.0,
+      "theta": 1.5707963267948966,
+      "origin": [
+        -1500.0,
+        1000.0,
+        -0.5
+      ],
+      "psi": 0.0,
+      "bp_location": [
+        -1500.0,
+        900.0,
+        -0.5
+      ],
+      "bp_yaw": -90.0,
+      "bp_pitch": 0.0,
+      "bp_roll": 0.0
+    },
+    {
+      "id": "nontrivial_psi30_theta0_(2,1)",
+      "x": 2.0,
+      "y": 1.0,
+      "theta": 0.0,
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "psi": 30.0,
+      "bp_location": [
+        223.20508075688772,
+        13.397459621556118,
+        0.0
+      ],
+      "bp_yaw": 30.0,
+      "bp_pitch": 0.0,
+      "bp_roll": 0.0
+    },
+    {
+      "id": "PICK_1_t0_pose",
+      "x": 6.0,
+      "y": 10.0,
+      "theta": 0.2841,
+      "origin": [
+        -1500.0,
+        1000.0,
+        -0.5
+      ],
+      "psi": 0.0,
+      "bp_location": [
+        -900.0,
+        0.0,
+        -0.5
+      ],
+      "bp_yaw": -16.27773094177246,
+      "bp_pitch": 0.0,
+      "bp_roll": 0.0
+    },
+    {
+      "id": "DROP_B_psi-45_theta2.5",
+      "x": 17.3,
+      "y": 6.7,
+      "theta": 2.5,
+      "origin": [
+        -1500.0,
+        1000.0,
+        -0.5
+      ],
+      "psi": -45.0,
+      "bp_location": [
+        -750.4668119422596,
+        -697.0562748477143,
+        -0.5
+      ],
+      "bp_yaw": 171.7605438232422,
+      "bp_pitch": 0.0,
+      "bp_roll": 0.0
+    },
+    {
+      "id": "unwind_theta_minus_pi",
+      "x": 3.0,
+      "y": 3.0,
+      "theta": -3.141592653589793,
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "psi": 0.0,
+      "bp_location": [
+        300.0,
+        -300.0,
+        0.0
+      ],
+      "bp_yaw": 180.0,
+      "bp_pitch": 0.0,
+      "bp_roll": 0.0
+    },
+    {
+      "id": "unwind_theta_plus_pi",
+      "x": 3.0,
+      "y": 3.0,
+      "theta": 3.141592653589793,
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "psi": 0.0,
+      "bp_location": [
+        300.0,
+        -300.0,
+        0.0
+      ],
+      "bp_yaw": 180.0,
+      "bp_pitch": 0.0,
+      "bp_roll": 0.0
+    },
+    {
+      "id": "unwind_psi170_theta-pi/2",
+      "x": 1.0,
+      "y": 0.0,
+      "theta": -1.5707963267948966,
+      "origin": [
+        10.0,
+        20.0,
+        30.0
+      ],
+      "psi": 170.0,
+      "bp_location": [
+        -88.4807753012208,
+        37.36481776669302,
+        30.0
+      ],
+      "bp_yaw": -100.0,
+      "bp_pitch": 0.0,
+      "bp_roll": 0.0
+    }
+  ],
+  "lerp_angle_rad": [
+    {
+      "A": 0.0,
+      "B": 1.5707963267948966,
+      "Alpha": 0.5,
+      "bp_result": 0.7853981633974483
+    },
+    {
+      "A": 3.0,
+      "B": -3.0,
+      "Alpha": 0.5,
+      "bp_result": 3.141592653589793
+    },
+    {
+      "A": -3.0,
+      "B": 3.0,
+      "Alpha": 0.25,
+      "bp_result": -3.0707963267948966
+    },
+    {
+      "A": 1.0,
+      "B": 1.0,
+      "Alpha": 0.7,
+      "bp_result": 1.0
+    },
+    {
+      "A": 0.2841,
+      "B": -2.6564,
+      "Alpha": 1.0,
+      "bp_result": -2.6564
+    },
+    {
+      "A": 0.2841,
+      "B": -2.6564,
+      "Alpha": 0.0,
+      "bp_result": 0.2841
+    },
+    {
+      "A": -2.9,
+      "B": 2.9,
+      "Alpha": 1.0,
+      "bp_result": -3.3831853071795868
+    }
+  ]
+}
