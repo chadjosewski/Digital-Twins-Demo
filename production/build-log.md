@@ -6,6 +6,16 @@ milestone; **hands-on** = human time actively spent (not tracked before M1 — l
 rather than estimated). Agent = Claude Code (Opus 5.5 / Sonnet 5.5) with Nwiro MCP
 (primary) and Unreal MCP.
 
+> **Repository move (2026-11-22).** The project moved from a private Gitea server
+> (`E:\_unreal_repos\SAS_DT_Demo`) to GitHub:
+> [github.com/cjosewski/Digital-Twins-Demo](https://github.com/cjosewski/Digital-Twins-Demo).
+> It arrived as a single snapshot commit (`0ac7c8e`, "Project migration"), and the
+> milestone history did not come across. The short hashes in the **Commits** column below
+> (`ba2fa64` … `c34b856`) are from the old Gitea history and do not resolve in the GitHub repo.
+> The absolute `E:\_unreal_repos\SAS_DT_Demo\Saved\...` paths in the files under
+> `production/qa/evidence/` are what the checkers printed at the time. They are kept unchanged
+> as recorded output.
+
 | # | Milestone | Start | End | Wall-clock | Hands-on | Commits | Evidence |
 |---|---|---|---|---|---|---|---|
 | — | Planning: research sweep (9 agents) + SDD/GDD + game brief | 10:44 | 14:46 | ~4 h (incl. ~2.5 h repo/Git/LFS repair) | — | `0035676`, `629a3d7` | `design/gdd/mini-warehouse-twin.md` |

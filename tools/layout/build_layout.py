@@ -19,7 +19,7 @@ It never creates or saves assets (layout materials come from make_layout_materia
 headless once). Logs one line: TWIN_LAYOUT_RESULT=<json summary>.
 
 Run inside the running editor (e.g. through an execute_python tool):
-    import runpy; runpy.run_path(r"E:/_unreal_repos/SAS_DT_Demo/tools/layout/build_layout.py", run_name="__main__")
+    import runpy; runpy.run_path(r"D:/_Repos/Digital-Twins-Demo/tools/layout/build_layout.py", run_name="__main__")
 Run headless (pythonscript commandlet; --map loads a level first, --save saves it after):
     UnrealEditor-Cmd.exe <uproject> -run=pythonscript -script="<abs>/build_layout.py --map /Game/... --save"
 The pure-Python planning part (no `unreal`) can be checked offline: python build_layout.py --plan-only

@@ -88,7 +88,7 @@ through Nwiro `execute_python`:
 ```python
 import os, runpy
 os.environ["TWIN_RENDER_CONFIG"] = r"C:/somewhere/render_A.json"   # optional overrides
-runpy.run_path(r"E:/_unreal_repos/SAS_DT_Demo/tools/video/render_twin_demo.py", run_name="__main__")
+runpy.run_path(r"D:/_Repos/Digital-Twins-Demo/tools/video/render_twin_demo.py", run_name="__main__")
 ```
 
 **Parameters.** All parameters are in the `CONFIG` block at the top of the script. A JSON
@@ -137,7 +137,7 @@ your tag is in `Saved/Logs/SAS_DT_Demo.log`. Do not judge completion by the MP4'
 **Restoring by hand.** If a render was aborted, run the restore yourself:
 
 ```python
-g = runpy.run_path(r"E:/_unreal_repos/SAS_DT_Demo/tools/video/render_twin_demo.py", run_name="twin_render_lib")
+g = runpy.run_path(r"D:/_Repos/Digital-Twins-Demo/tools/video/render_twin_demo.py", run_name="twin_render_lib")
 g["restore"]()
 ```
 
