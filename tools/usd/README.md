@@ -14,7 +14,7 @@ Both scripts upsert their entries into `manifest.json`, so you can re-run either
 ```powershell
 $Blender = "C:\Program Files\Blender Foundation\Blender 5.2\blender.exe"   # tested: 5.2.2 LTS
 $Py      = "C:\Python314\python.exe"
-$Repo    = "D:\_Repos\Digital-Twins-Demo"   # your clone of github.com/cjosewski/Digital-Twins-Demo
+$Repo    = "D:\_Repos\Digital-Twins-Demo"   # your clone of github.com/chadjosewski/Digital-Twins-Demo
 $Kenney  = "$env:TEMP\kenney"        # any work folder OUTSIDE the repo
 
 # 1+2. Download each kit zip into its own new folder, then extract it into a new folder
