@@ -71,7 +71,7 @@ Run every command from the repo root in PowerShell.
 ```powershell
 # 1. Clone (LFS content is pulled on checkout)
 git lfs install
-git clone https://github.com/cjosewski/Digital-Twins-Demo.git
+git clone https://github.com/chadjosewski/Digital-Twins-Demo.git
 cd Digital-Twins-Demo
 
 # 2. Build the editor target
