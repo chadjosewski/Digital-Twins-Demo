@@ -1,4 +1,4 @@
-# Digital-Twins-Demo: Mini Warehouse Twin
+# Mini Warehouse Twin
 
 A small warehouse digital twin built in **Unreal Engine 5.8.3**. One AGV drives its route
 from a streaming telemetry feed: a CSV is replayed over local MQTT. A HUD shows live
@@ -71,8 +71,8 @@ Run every command from the repo root in PowerShell.
 ```powershell
 # 1. Clone (LFS content is pulled on checkout)
 git lfs install
-git clone https://github.com/chadjosewski/Digital-Twins-Demo.git
-cd Digital-Twins-Demo
+git clone https://github.com/chadjosewski/mini-warehouse-twin.git
+cd mini-warehouse-twin
 
 # 2. Build the editor target
 & "C:/Program Files/Epic Games/UE_5.8/Engine/Binaries/DotNET/UnrealBuildTool/UnrealBuildTool.exe" `
@@ -136,7 +136,7 @@ C:\Python314\python.exe -I -B tools/video/check_mp4.py <file.mp4> --duration 60 
 
 The editor-side scripts (`tools/layout/*.py`, `tools/video/render_twin_demo.py`) are run
 inside the editor with `runpy.run_path(r"<repo>/tools/...")`. Their docs give the path as
-`D:/_Repos/Digital-Twins-Demo`; change it if your clone is somewhere else.
+`D:/_Repos/mini-warehouse-twin`; change it if your clone is somewhere else.
 
 ## Agent workflow
 
