@@ -5,7 +5,7 @@ See tools/video/README.md, section "Rendering the 60 s video".
 
     import os, runpy
     os.environ["TWIN_RENDER_CONFIG"] = r"C:/path/to/render_A.json"   # optional
-    runpy.run_path(r"D:/_Repos/Digital-Twins-Demo/tools/video/render_twin_demo.py", run_name="__main__")
+    runpy.run_path(r"D:/_Repos/mini-warehouse-twin/tools/video/render_twin_demo.py", run_name="__main__")
 
 Every parameter lives in CONFIG below. A JSON file named by the environment
 variable TWIN_RENDER_CONFIG overrides any subset of the keys (unknown keys are
@@ -16,7 +16,7 @@ the FeedDirector / ShowDirector instance values and logs
 
 Run restore() by hand (for example after an aborted render):
 
-    g = runpy.run_path(r"D:/_Repos/Digital-Twins-Demo/tools/video/render_twin_demo.py", run_name="twin_render_lib")
+    g = runpy.run_path(r"D:/_Repos/mini-warehouse-twin/tools/video/render_twin_demo.py", run_name="twin_render_lib")
     g["restore"]()
 
 restore() and the finish callback change instance values in the editor world,

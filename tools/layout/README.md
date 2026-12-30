@@ -15,7 +15,7 @@ Every run first destroys the actors tagged `TwinLayout`, so it is idempotent. St
 The build logs `TWIN_LAYOUT_RESULT=<json>`. The summary includes counts per class, the bbox, and the minimum clearance from the CSV swept footprint and from the route polyline to every obstacle (the run fails if either is under 1.5 m).
 
 - **In the editor** (Nwiro `execute_python`; the line contains no filtered substring), then save the level:
-  `import runpy; runpy.run_path(r"D:/_Repos/Digital-Twins-Demo/tools/layout/build_layout.py", run_name="__main__")`
+  `import runpy; runpy.run_path(r"D:/_Repos/mini-warehouse-twin/tools/layout/build_layout.py", run_name="__main__")`
 - **Headless** (`UnrealEditor-Cmd.exe <uproject> -run=pythonscript -script="<abs script> <args>" -unattended -nullrhi -nosplash`):
   - `make_layout_materials.py`: run once. It creates `/Game/Twin/Materials/Layout/MI_Layout_*` and refuses to run outside a commandlet.
   - `test_layout_headless.py [result.json]`:
@@ -50,6 +50,6 @@ The build logs `TWIN_LAYOUT_RESULT=<json>`. The summary includes counts per clas
 - **Material:** `/Game/Twin/Materials/MI_RouteLine`, a child of `M_AgvStatus` (magenta `StatusColor`, `EmissiveStrength`). Tune the look there, not in the script.
 - **Result log:** `TWIN_ROUTE_RESULT=<json>` gives the segment count, `total_length_m`, and `max_vertex_deviation_cm`. The deviation is measured from the spawned strip ends and joint centres against F1; the run reports `ok:false` above 5 cm.
 - **In the editor** (Nwiro `execute_python`), then save the level:
-  `import runpy; runpy.run_path(r"D:/_Repos/Digital-Twins-Demo/tools/layout/build_route_line.py", run_name="__main__")`
+  `import runpy; runpy.run_path(r"D:/_Repos/mini-warehouse-twin/tools/layout/build_route_line.py", run_name="__main__")`
 - **Offline:** `python build_route_line.py --plan-only` prints the legs and lengths without Unreal.
 - **CONFIG knobs:** `strip_width_cm` (8), `z_offset_cm` (0.3 above FloorTopZ; the zone lines are at 0.5), `joint_diameter_cm`, `joint_height_cm`, `dedupe_tol_m`, `materials` (fallback list), plus the director/tag names.

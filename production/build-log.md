@@ -8,7 +8,7 @@ rather than estimated). Agent = Claude Code (Opus 5.5 / Sonnet 5.5) with Nwiro M
 
 > **Repository move (2026-11-22).** The project moved from a private Gitea server
 > (`E:\_unreal_repos\SAS_DT_Demo`) to GitHub:
-> [github.com/chadjosewski/Digital-Twins-Demo](https://github.com/chadjosewski/Digital-Twins-Demo).
+> [github.com/chadjosewski/mini-warehouse-twin](https://github.com/chadjosewski/mini-warehouse-twin).
 > It arrived as a single snapshot commit (`0ac7c8e`, "Project migration"), and the
 > milestone history did not come across. The short hashes in the **Commits** column below
 > (`ba2fa64` … `c34b856`) are from the old Gitea history and do not resolve in the GitHub repo.

@@ -23,7 +23,7 @@ Logs one line: TWIN_ROUTE_RESULT=<json summary> with the segment count, the tota
 max deviation (cm) of the drawn vertices from F1, measured from the spawned geometry.
 
 Run inside the running editor (e.g. through an execute_python tool), then save the level:
-    import runpy; runpy.run_path(r"D:/_Repos/Digital-Twins-Demo/tools/layout/build_route_line.py", run_name="__main__")
+    import runpy; runpy.run_path(r"D:/_Repos/mini-warehouse-twin/tools/layout/build_route_line.py", run_name="__main__")
 Offline check of the legs and lengths (no Unreal):
     python build_route_line.py --plan-only
 """
